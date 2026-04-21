@@ -1,6 +1,7 @@
-/* This list of dependencies is based on the official Mathworks dockerfile for
-   R2020a, available at
-     https://github.com/mathworks-ref-arch/container-images
+/*
+  This list of dependencies is based on the official Mathworks dockerfile for
+  R2020a, available at
+    https://github.com/mathworks-ref-arch/container-images
 */
 pkgs:
 
@@ -63,24 +64,23 @@ pkgs:
   # Needed since 2024
   libgbm
 
-]) ++ (with pkgs.xorg; [
-  libSM
-  libX11
+  libsm
+  libx11
   libxcb
-  libXcomposite
-  libXcursor
-  libXdamage
-  libXext
-  libXfixes
-  libXft
-  libXi
-  libXinerama
-  libXrandr
-  libXrender
-  libXt
-  libXtst
-  libXxf86vm
+  libxcomposite
+  libxcursor
+  libxdamage
+  libxext
+  libxfixes
+  libxft
+  libxi
+  libxinerama
+  libxrandr
+  libxrender
+  libxt
+  libxtst
+  libxxf86vm
 
   # Needed since 2025
-  libICE
+  libice
 ])

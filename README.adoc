@@ -1,13 +1,7 @@
 [WARNING]
 ====
-
-This project is archived. I created it back when I had only a native NixOS
-machine available for writing Matlab Code. Now I avoid using Matlab, and I use
-Python. If you really have to use Matlab, I feel sorry for you, and I'd
-recommend to do it on a Windows machine or another distribution. If you are
-using NixOS as the main top level OS, and you really can't convince your boss
-to use a better programming language, try out https://distrobox.it/[distrobox].
-
+I only maintain this for a bit longer till i finish uni, after that i hope to
+never have to touch the cursed hellscape that is matlab.
 ====
 
 = Matlab for Nix users
